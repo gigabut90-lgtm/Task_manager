@@ -2,20 +2,17 @@ from datetime import datetime
 
 def validate_task_title(title):
     title = title.strip()
-    if title == "" or len(title)<3:
-        print("Invalid title")
+    if len(title) == 0:
+        print("Title cannot be empty.")
         return False
-    else:
-        print(f"The title {title} is valid")
-        return True
-    
+    return True
+
 def validate_task_description(description):
-    if description == "" or len(description)<30:
-        print("Description invalid")
+    description = description.strip()
+    if len(description) == 0:
+        print("Description cannot be empty.")
         return False
-    else:
-        print("The description is valid")
-        return True
+    return True
     
 def validate_due_date(due_date):
     due_date=due_date.strip()
